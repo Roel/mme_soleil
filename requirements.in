@@ -3,5 +3,5 @@ quart-auth
 apscheduler
 hypercorn
 pandas
-pvlib
+pvlib<=0.16.1
 httpx

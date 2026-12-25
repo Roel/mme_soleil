@@ -79,7 +79,7 @@ pandas==3.1.2
     #   pvlib
 priority==2.0.0
     # via hypercorn
-pvlib==0.16.2
+pvlib==0.16.1
     # via -r requirements.in
 python-dateutil==4.0.0
     # via pandas
